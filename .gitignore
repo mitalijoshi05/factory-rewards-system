@@ -1,0 +1,26 @@
+
+# Environment variables and secrets
+.env
+.env.local
+.env.production
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Dependencies (if installed)
+vendor/
+node_modules/
